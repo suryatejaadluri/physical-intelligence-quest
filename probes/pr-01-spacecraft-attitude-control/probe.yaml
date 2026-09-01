@@ -1,0 +1,19 @@
+code: PR-01
+name: Spacecraft Attitude Control
+status: active
+source_encounter: W04
+current_phase:
+  code: PH-02
+  name: Decision Bottlenecks
+phases:
+  PH-01:
+    name: Mechanism Foothold
+    status: complete
+    receipt: ph-01-mechanism-foothold/receipts/mechanism-foothold.md
+  PH-02:
+    name: Decision Bottlenecks
+    status: active
+    receipt: ph-02-decision-bottlenecks/receipts/README.md
+opened: 2026-08-25
+phase_2_started: 2026-09-01
+
