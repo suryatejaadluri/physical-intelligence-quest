@@ -1,5 +1,9 @@
 # PR-01 / D-03 â€” Momentum and Constraint Trade-offs
 
+**Current verdict:** Park as a standalone first probe; constrained optimization dominates the core action.
+
+**Deep evidence:** [Momentum and constraint evidence packet](../research/D-03-momentum-constraints-evidence.md)
+
 ## Normalized decision
 
 When reaction-wheel momentum approaches its operating limit while science targets, downlink windows, eclipse, battery state, thermal limits, and pointing constraints compete, a mission-planning or autonomy engineer chooses whether to continue the mission activity, repoint, charge, downlink, or desaturate. The decision affects science yield, fuel consumption, lifetime, availability, and safety over minutes to planning cycles.
@@ -39,4 +43,3 @@ This candidate must beat or complement those approaches for a specific reason. â
 ## Next evidence request
 
 Ask a mission planner for one sequence where wheel momentum conflicted with payload, contact, power, or thermal objectives: available actions, planning horizon, current optimizer/rules, override reason, and outcome cost.
-
